@@ -2,16 +2,16 @@
 
 pkgname=biglinux-virt-manager-config
 pkgdesc="Meta Package for install and configure virt-manager in biglinux"
-depends=('virt-manager' 'qemu-full' 'dnsmasq' 'bridge-utils' 'edk2-ovmf' 'swtpm' 'biglinux-improve-compatibility')
+depends=('virt-manager' 'qemu-full' 'vde2' 'dnsmasq' 'bridge-utils' 'edk2-ovmf' 'swtpm')
 # makedepends=('')
 # conflicts=('')
-pkgver=$(date +%y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=24.11.06
+pkgrel=1757
 arch=('any')
 license=('GPL3')
 url="https://github.com/biglinux/$pkgname"
 provides=("$pkgname")
-source=("git+${url}.git")
+source=("git+${url}.git#branch=stable-2024-11-06_14-55")
 md5sums=('SKIP')
 if [ -e "${pkgname}.install" ];then
     install=${pkgname}.install
